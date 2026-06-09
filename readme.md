@@ -65,6 +65,7 @@ Platforms and resources that offer learning and tutorials for developers, design
 - **[theanarchistlibrary.org](https://theanarchistlibrary.org/category/topic)** - Anarchist archives preserve records from the international anarchist movement in personal and institutional collections around the world. 
 - **[arxiv](https://arxiv.org/)** -
 - **[pubmed](https://pubmed.ncbi.nlm.nih.gov/)** -
+- **[webdesignmuseum.org](https://www.webdesignmuseum.org/)** - Web Design Museum exhibits thousands of screenshots and videos of websites, apps, software, and Flash games from the 1990s to the late 2000s.
 - **[eloquentjavascript](https://eloquentjavascript.net/)** -
 - **[dspace.mit.edu](https://dspace.mit.edu/discover?rpp=10&etal=0&query=Computer+Science+and+Engineering&scope=1721.1%2F131024&group_by=none&page=5&filtertype_0=department&filter_relational_operator_0=authority&filter_0=e0388fde6789bc552d191b61eb312644)** - for research paper
 - **[developers.google.com/search/docs](https://developers.google.com/search/docs)** - 
