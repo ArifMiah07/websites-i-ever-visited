@@ -66,7 +66,8 @@ Platforms and resources that offer learning and tutorials for developers, design
 - **[arxiv](https://arxiv.org/)** -
 - **[pubmed](https://pubmed.ncbi.nlm.nih.gov/)** -
 - **[webdesignmuseum.org](https://www.webdesignmuseum.org/)** - Web Design Museum exhibits thousands of screenshots and videos of websites, apps, software, and Flash games from the 1990s to the late 2000s.
-- **[eloquentjavascript](https://eloquentjavascript.net/)** -
+- **[eloquentjavascript](https://eloquentjavascript.net/)** - Git Cheat Sheet · Getting Started · Prepare to Commit · Make Commits · Move Between Branches · Diff Staged/Unstaged Changes · Diff Commits · Ways to refer to a commit.
+- **[git-scm.com/cheat-sheet](https://git-scm.com/cheat-sheet)** - 
 - **[dspace.mit.edu](https://dspace.mit.edu/discover?rpp=10&etal=0&query=Computer+Science+and+Engineering&scope=1721.1%2F131024&group_by=none&page=5&filtertype_0=department&filter_relational_operator_0=authority&filter_0=e0388fde6789bc552d191b61eb312644)** - for research paper
 - **[developers.google.com/search/docs](https://developers.google.com/search/docs)** - 
 - **[92 Markdown Editors](https://www.getfreeebooks.com/markdown-editors-and-tools-for-all-your-writing-needs/)** - 92 Markdown Editors and Tools for All Your Writing Needs
