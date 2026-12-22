@@ -592,7 +592,7 @@ People whose writing I respect and read regularly.
 - **[Evan Hahn](https://evanhahn.com/)** - JavaScript, embedded systems, and clear technical deep-dives.
 - **[Lobste.rs](https://lobste.rs/)** - Invite-only computing link aggregator. Deep technical discussions without the noise.
 - **[Steve Klabnik](https://steveklabnik.com/)** - Rust, programming languages, and the culture of software engineering.
-- **[Xe Iaso](https://xeiaso.net/)** - NixOS, Go, infrastructure, and trans tech perspectives.
+- **[Xe Iaso](https://xeiaso.net/)** - NixOS, Go, infrastructure, and personal tech writing.
 - **[Patrick Collison](https://patrickcollison.com/)** - Fast, interesting links and essays on science and technology.
 - **[Coding Horror](https://blog.codinghorror.com/)** - Jeff Atwood on programming, Stack Overflow, and software craftsmanship.
 - **[Bjango](https://bjango.com/articles/)** - Marc Edwards on iOS/macOS design, icon design, and developer tools.
