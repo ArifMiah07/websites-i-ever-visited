@@ -705,6 +705,19 @@ If you know an amazing website that fits one of the categories above (or a bette
 
 A special thanks to all the website creators and developers who built the resources featured in this repository.
 
+## Contributors
+
+Thanks to everyone who has suggested resources, opened issues, or contributed improvements.
+
+<div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+  <a href="https://github.com/ArifMiah07" title="ArifMiah07">
+    <img src="https://github.com/ArifMiah07.png?size=96" width="56" height="56" alt="ArifMiah07" style="border-radius:50%; border:2px solid #d0d7de;" />
+  </a>
+  <a href="https://github.com/IvanRichter" title="IvanRichter">
+    <img src="https://github.com/IvanRichter.png?size=96" width="56" height="56" alt="IvanRichter" style="border-radius:50%; border:2px solid #d0d7de;" />
+  </a>
+</div>
+
 ---
 
 <p align="center">Made with ❤️ by <a href="https://github.com/ArifMiah07">Arif Miah</a></p>
