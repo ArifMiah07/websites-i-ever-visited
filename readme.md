@@ -27,6 +27,7 @@ This repository is a personal archive of websites I’ve visited and wanted to k
 - **[daily.dev](https://www.daily.dev)** - Curated developer news and articles in one feed.
 - **[dev.to](https://www.dev.to)** - Developer community for articles, discussions, and projects.
 - **[boot.dev](https://www.boot.dev/)** - Interactive backend programming courses and learning paths.
+- **[Resource Planet](https://resources.packscena.com/)** - Chinese-language resource catalog for programming, video editing, and design (materials shared via Quark/Baidu Netdisk).
 - **[freeCodeCamp (via YouTube)](https://www.youtube.com)** - Video tutorials, courses, and guides on a wide range of topics.
 - **[web.dev](https://web.dev/)** - Google’s guidance for building modern, high-quality web experiences.
 - **[free-for.dev](https://free-for.dev/#/?id=font)** - Curated list of free tiers and services for developers.
@@ -461,6 +462,9 @@ This repository is a personal archive of websites I’ve visited and wanted to k
 - **[Hailuo AI](https://hailuoai.video/)** - AI video generation platform.
 - **[Kling AI](https://klingai.com/)** - AI video generation platform.
 
+### AI Audio & Media Tools
+- **[Noise Reducer](https://noise-reducer.com)** - Free online audio/video noise remover for background noise like wind, traffic, hum, hiss, echo, and chatter.
+
 ## Developer Tools
 
 - **[GitHub](https://www.github.com)** - Code hosting, version control, and collaboration platform.
@@ -715,6 +719,9 @@ Thanks to everyone who has suggested resources, opened issues, or contributed im
   </a>
   <a href="https://github.com/IvanRichter" title="IvanRichter">
     <img src="https://github.com/IvanRichter.png?size=96" width="56" height="56" alt="IvanRichter" style="border-radius:50%; border:2px solid #d0d7de;" />
+  </a>
+  <a href="https://github.com/JonathanOwenTJ" title="JonathanOwenTJ">
+    <img src="https://github.com/JonathanOwenTJ.png?size=96" width="56" height="56" alt="JonathanOwenTJ" style="border-radius:50%; border:2px solid #d0d7de;" />
   </a>
 </div>
 
