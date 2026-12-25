@@ -684,6 +684,7 @@ _This list will grow over time._
 - **[92 Markdown Editors and Tools](https://www.getfreeebooks.com/markdown-editors-and-tools-for-all-your-writing-needs/)** - Roundup article of Markdown editors/tools.
 - **[Element](https://app.element.io/)** - Matrix-based secure messenger and collaboration app.
 - **[Zelo.wtf](https://zelo.wtf/)** - Programming/engineering blog.
+- **[Health Vietnam](https://healthvietnam.com/)** - Free clinical & public-health reference site with 60 browser-private calculators, 52 health quizzes across 28 specialties, 134,700+ Vietnam medical facilities, and read-only MCP/API access (educational reference only).
 
 ### GitHub Repos / Curated Lists
 - **[alx-xlx/Tools-Collection](https://github.com/alx-xlx/Tools-Collection)** - Curated collection of tools.
